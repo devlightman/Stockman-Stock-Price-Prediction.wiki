@@ -1,5 +1,5 @@
 Welcome to the Stock-Price-Prediction wiki!
 
->This program uses an artificial recurrent neural network, more specifically, the LSTM architecture to predict the closing stock price of a corporation using the past 60 days stock price. The program uses python and was run on PyCharm Professional and Google Colaboratory as the IDE, but any other standard python IDE can be used to execute the code. 
+This program uses an artificial recurrent neural network, more specifically, the LSTM architecture to predict the closing stock price of a corporation using the past 60 days stock price. The program uses python and was run on PyCharm Professional and Google Colaboratory as the IDE, but any other standard python IDE can be used to execute the code. 
 
 For the libraries, math, numpy, pandas, pandas_datareader, MinMaxScaler from sklearn, Sequential from keras.models , Dense and LSTM from keras.layers were imported. The program imported matplotlib.pyplot as plt and use ‘fivethirtyeight’ as the plt style. The program uses yahoo finance to import the stock information and the start and end date, as well as the company ticker can be modified to the user’s discretion.  
